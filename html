@@ -1,0 +1,44 @@
+<!-- 
+Online HTML, CSS and JavaScript editor to run code online.
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>CatFeeder</title>
+</head>
+
+<body>
+  <h1>
+    Cat Feeder
+  </h1>
+  <div class="Disttrigger">
+    <p>At what distance should the sensor trigger?</p>
+    <input type="number" min="5" max="100" autocomplete="on">
+    <p id="sensorelement"></p>
+  </div>
+  
+  <div class="FoodLevel">
+    <p>How much food is still there (in percent)?</p>
+    <p id="foodpercent"></p>
+  </div>
+
+  <div class="Sensortriggered">
+    <p>How many times did the sensor get triggered today</p>
+    <p id="foodeaten"></p>
+  </div>
+
+  <div class="Disttrigger">
+    <p>At what percent should i send you a Notfication</p>
+    <input type="number" id="Notfication" min="5" max="80" value="10">
+    <button onclick="updateVariable()">Set Number</button>
+  </div>
+
+  <script src="script.js">
+  </script>
+</body>
+
+</html>

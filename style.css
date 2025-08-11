@@ -1,0 +1,37 @@
+body {
+  margin: 20px;
+  background-color: rgb(214, 212, 212);
+  font-family: sans-serif;
+}
+
+h1 {
+    background-color: rgb(202, 202, 202);
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 5px;
+    box-shadow: black;
+}
+
+.Disttrigger {
+    text-align: left;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px;
+    box-shadow: black;
+}
+
+.FoodLevel {
+    text-align: left;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px;
+    box-shadow: black;
+}
+
+.Sensortriggered {
+    text-align: left;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px;
+    box-shadow: black;
+}
